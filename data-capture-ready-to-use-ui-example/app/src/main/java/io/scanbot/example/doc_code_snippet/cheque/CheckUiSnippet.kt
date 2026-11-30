@@ -658,3 +658,13 @@ fun handleResult(checkScannerFrameHandler: CheckScannerFrameHandler) {
     false
     // @EndTag("Handle Result")
 }
+
+
+fun checkAccessibilitySnippet() {
+    // @Tag("Accessibility")
+    val configuration = CheckScannerScreenConfiguration().apply {
+        this.actionBar.zoomButton.title.visible = true
+        this.actionBar.torchButton.title.visible = true
+    }
+    // @EndTag("Accessibility")
+}

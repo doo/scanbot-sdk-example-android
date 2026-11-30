@@ -605,3 +605,12 @@ class ComposeSnippet : AppCompatActivity() {
     }
     // @EndTag("Compose Example")
 }
+
+fun documentDataExtractorAccessibilitySnippet() {
+    // @Tag("Accessibility")
+    val configuration = DocumentDataExtractorScreenConfiguration().apply {
+        this.actionBar.zoomButton.title.visible = true
+        this.actionBar.torchButton.title.visible = true
+    }
+    // @EndTag("Accessibility")
+}
