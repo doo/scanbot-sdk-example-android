@@ -600,3 +600,12 @@ class ComposeSnippet : AppCompatActivity() {
     // @EndTag("Compose Example")
 }
 
+
+fun vinAccessibilitySnippet() {
+    // @Tag("Accessibility")
+    val configuration = VinScannerScreenConfiguration().apply {
+        this.actionBar.zoomButton.title.visible = true
+        this.actionBar.torchButton.title.visible = true
+    }
+    // @EndTag("Accessibility")
+}

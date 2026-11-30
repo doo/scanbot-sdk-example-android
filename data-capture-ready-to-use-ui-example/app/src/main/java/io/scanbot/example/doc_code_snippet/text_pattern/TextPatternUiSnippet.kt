@@ -624,3 +624,12 @@ class ComposeSnippet : AppCompatActivity() {
     // @EndTag("Compose Example")
 }
 
+
+fun textPatternAccessibilitySnippet() {
+    // @Tag("Accessibility")
+    val configuration = TextPatternScannerScreenConfiguration().apply {
+        this.actionBar.zoomButton.title.visible = true
+        this.actionBar.torchButton.title.visible = true
+    }
+    // @EndTag("Accessibility")
+}

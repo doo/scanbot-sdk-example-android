@@ -676,3 +676,12 @@ class ComposeSnippet : AppCompatActivity() {
     // @EndTag("Compose Example")
 }
 
+
+fun creditCardAccessibilitySnippet() {
+    // @Tag("Accessibility")
+    val configuration = CreditCardScannerScreenConfiguration().apply {
+        this.actionBar.zoomButton.title.visible = true
+        this.actionBar.torchButton.title.visible = true
+    }
+    // @EndTag("Accessibility")
+}

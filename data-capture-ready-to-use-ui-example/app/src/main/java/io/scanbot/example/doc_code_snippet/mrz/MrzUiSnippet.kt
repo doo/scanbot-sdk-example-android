@@ -682,3 +682,12 @@ class ComposeSnippet : AppCompatActivity() {
     }
     // @EndTag("Compose Example")
 }
+
+fun mrzAccessibilitySnippet() {
+    // @Tag("Accessibility")
+    val configuration = MrzScannerScreenConfiguration().apply {
+        this.actionBar.zoomButton.title.visible = true
+        this.actionBar.torchButton.title.visible = true
+    }
+    // @EndTag("Accessibility")
+}
