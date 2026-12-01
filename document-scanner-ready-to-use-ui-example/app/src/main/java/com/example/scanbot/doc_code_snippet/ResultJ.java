@@ -21,7 +21,7 @@ public class ResultJ {
             Log.e("TAG", "Barcode scanning failed: " + message);
         }
     }
-    // @Tag("Handle Result with ifs in java")
+    // @EndTag("Handle Result with ifs in java")
 
     // @Tag("Handle Result with getter functions in java")
     public void resultWithGetters(Result<BarcodeScannerResult> result) {
@@ -30,5 +30,5 @@ public class ResultJ {
         // get value or throw exception if unsuccessful then handle exception with try-catch
         BarcodeScannerResult nonNullableResult = result.getOrThrow();
     }
-    // @Tag("Handle Result with getter functions in java")
+    // @EndTag("Handle Result with getter functions in java")
 }
