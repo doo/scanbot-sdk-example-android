@@ -1,6 +1,7 @@
 package com.example.scanbot.doc_code_snippet.rtu_ui
 
 
+// @Tag("Localization")
 import android.app.Activity
 import android.os.Bundle
 import androidx.activity.result.ActivityResultLauncher
@@ -57,4 +58,4 @@ class LocalizationSnippet : AppCompatActivity() {
         documentScannerResult.launch(configuration)
     }
 }
-
+// @EndTag("Localization")

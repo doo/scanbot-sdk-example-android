@@ -1,6 +1,7 @@
 package com.example.scanbot.doc_code_snippet.rtu_ui
 
 
+// @Tag("Launching The Scanner")
 import android.app.Activity
 import android.os.Bundle
 import androidx.activity.result.ActivityResultLauncher
@@ -50,4 +51,4 @@ class LaunchSnippet : AppCompatActivity() {
         documentScannerResult.launch(configuration)
     }
 }
-
+// @EndTag("Launching The Scanner")

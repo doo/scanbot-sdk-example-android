@@ -70,5 +70,5 @@ class ComposeSnippet : AppCompatActivity() {
         }
     }
 }
-// @EndPage("Jetpack Compose: Single Page With Finder Overlay")
+// @EndTag("Jetpack Compose: Single Page With Finder Overlay")
 

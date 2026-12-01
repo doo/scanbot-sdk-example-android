@@ -139,7 +139,7 @@ fun handleResultSnippet(activity: AppCompatActivity, recognitionResult: Document
 }
 
 fun handleEHICResultSnippet(activity: AppCompatActivity, recognitionResult: DocumentDataExtractionResult) {
-    // @Tag("Set the obtained extraction results to a TextView")
+    // @Tag("Set the obtained EHIC extraction results to a TextView")
     val myTextView = activity.findViewById<TextView>(R.id.my_text_view)
 
     val ehicDocument = EuropeanHealthInsuranceCard(recognitionResult.document!!)
@@ -150,5 +150,5 @@ fun handleEHICResultSnippet(activity: AppCompatActivity, recognitionResult: Docu
             "Number of fields scanned: ${recognitionResult.document?.fields?.size ?: 0}"
 
     myTextView.text = resultsMessage
-    // @EndTag("Set the obtained extraction results to a TextView")
+    // @EndTag("Set the obtained EHIC extraction results to a TextView")
 }
