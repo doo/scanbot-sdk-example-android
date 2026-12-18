@@ -37,7 +37,7 @@ android {
     }
 }
 
-def scanbotSdkVersion =  "11.0.0.162-STAGING-SNAPSHOT"
+def scanbotSdkVersion =  "11.0.0.1218-SNAPSHOT"
 
 dependencies {
 
