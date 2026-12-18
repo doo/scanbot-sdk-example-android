@@ -1,5 +1,6 @@
 package com.example.scanbot.doc_code_snippet.rtu_ui
 
+import io.scanbot.sdk.ui_v2.common.PolygonOutlineMode
 import io.scanbot.sdk.ui_v2.document.configuration.DocumentScanningFlow
 import io.scanbot.sdk.ui_v2.document.configuration.ShutterButtonMode
 
@@ -47,4 +48,20 @@ fun croppingAccessibilityControls() {
         screens.cropping.accessibilityToolbar.visible = true
     }
     // @EndTag("Cropping screen: accessibility controls")
+}
+
+fun cameraPolygonOutlineMode() {
+    // @Tag("Camera screen: polygon outline mode")
+    val configuration = DocumentScanningFlow().apply {
+        screens.camera.polygon.outlineMode = PolygonOutlineMode.STROKE
+    }
+    // @EndTag("Camera screen: polygon outline mode")
+}
+
+fun croppingPolygonOutlineMode() {
+    // @Tag("Cropping screen: polygon outline mode")
+    val configuration = DocumentScanningFlow().apply {
+        screens.cropping.croppingPolygonOutlineMode = PolygonOutlineMode.STROKE
+    }
+    // @EndTag("Cropping screen: polygon outline mode")
 }
