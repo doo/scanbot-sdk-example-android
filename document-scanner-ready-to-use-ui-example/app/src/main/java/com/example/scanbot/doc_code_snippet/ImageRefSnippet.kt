@@ -120,7 +120,7 @@ fun createImageRefFrom(filePath: String) {
 }
 // @EndTag("ImageRef from file")
 
-// @Tag("Using ImageRef)
+// @Tag("Using ImageRef")
 fun useImageRef(imageRef: ImageRef, barcodeScanner: BarcodeScanner) {
     // use image ref to detect barcodes on it
     val barcodes = barcodeScanner.run(imageRef)
@@ -132,7 +132,7 @@ fun useImageRef(imageRef: ImageRef, barcodeScanner: BarcodeScanner) {
         val barcodes2 = barcodeScanner.run(imgRef)
     }
 }
-// @EndTag("Using ImageRef)
+// @EndTag("Using ImageRef")
 
 // @Tag("ImageRef metadata")
 fun getImageRefMetadata(imageRef: ImageRef) {

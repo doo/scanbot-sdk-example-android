@@ -42,4 +42,4 @@
         app:layout_constraintStart_toStartOf="parent"
         tools:text="Result: status=SuccessFound" />
 </androidx.constraintlayout.widget.ConstraintLayout>
-    <!-- @Tag("Text Pattern Camera Layout")-->
+    <!-- @EndTag("Text Pattern Camera Layout")-->

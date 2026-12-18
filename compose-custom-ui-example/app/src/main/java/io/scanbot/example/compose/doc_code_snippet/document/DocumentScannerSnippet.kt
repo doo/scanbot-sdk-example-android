@@ -289,7 +289,7 @@ fun SnapButtonSnippet() {
 }
 // @EndTag("Detailed Snap Button Composable")
 
-// @Tag(" Document AR overlay Snippet")
+// @Tag("Document AR overlay Snippet")
 @Composable
 fun DocumentArOverlaySnippet(dataFlow: SharedFlow<Pair<DocumentDetectionResult, FrameHandler.Frame>>) {
     // AR Overlay composable that will be drawn over the camera preview
@@ -331,3 +331,4 @@ fun DocumentArOverlaySnippet(dataFlow: SharedFlow<Pair<DocumentDetectionResult, 
         },
     )
 }
+// @EndTag("Document AR overlay Snippet")

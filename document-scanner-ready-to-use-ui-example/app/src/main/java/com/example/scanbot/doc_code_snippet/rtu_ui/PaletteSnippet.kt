@@ -1,6 +1,7 @@
 package com.example.scanbot.doc_code_snippet.rtu_ui
 
 
+// @Tag("Palette")
 import android.app.Activity
 import android.os.Bundle
 import androidx.activity.result.ActivityResultLauncher
@@ -70,4 +71,4 @@ class PaletteSnippet : AppCompatActivity() {
         documentScannerResult.launch(configuration)
     }
 }
-
+// @EndTag("Palette")
